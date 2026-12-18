@@ -26,7 +26,7 @@
       upgrade-insecure-requests;"
   />
   <title>Cómo elegir el mejor aislamiento acústico para tu vivienda | Raúl Diez García</title>
-  <meta name="description" content="Guía práctica para elegir el aislamiento acústico adecuado en tu vivienda: diferencia entre ruido aéreo y de impacto, sistemas de Pladur con lana de roca y errores que debes evitar." />
+  <meta name="description" content="Guía práctica para elegir el aislamiento acústico adecuado según el tipo de ruido: vecinos, tráfico o instalaciones. Materiales, sistemas y errores a evitar." />
   <link rel="canonical" href="https://pladuraislamientos.es/articulo-plantilla.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -97,6 +97,21 @@
       padding: 0 24px;
     }
 
+    .eyebrow {
+      display: inline-block;
+      font-family: "Poppins", sans-serif;
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--orange-dark);
+      margin-bottom: 14px;
+    }
+
+    .eyebrow.on-dark {
+      color: var(--orange);
+    }
+
     /* ---------- Buttons ---------- */
     .btn {
       display: inline-flex;
@@ -125,6 +140,16 @@
     .btn-primary:hover {
       background: var(--orange-dark);
       transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--navy);
+      border: 1px solid #e2e7ee;
+    }
+
+    .btn-secondary:hover {
+      background: #f0f3f7;
     }
 
     /* ---------- Header ---------- */
@@ -178,6 +203,7 @@
 
     .brand-name-short { display: none; }
 
+    /* ---------- Phone + WhatsApp next to the logo ---------- */
     .header-contacts {
       display: flex;
       align-items: center;
@@ -281,11 +307,481 @@
       border-radius: 2px;
     }
 
+    /* ---------- Hero ---------- */
+    .hero {
+      background: linear-gradient(135deg,
+          #eef3f9 0%,
+          #f6f8fb 45%,
+          #fdf4e7 100%);
+      padding: 64px 0 40px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 3.6vw, 3.15rem);
+      font-weight: 800;
+      margin-bottom: 22px;
+    }
+
+    .hero p.lead {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 540px;
+      margin-bottom: 30px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      align-items: stretch;
+    }
+
+    .stat-card {
+      background: var(--white);
+      border-radius: var(--radius-sm);
+      padding: 16px 16px;
+      box-shadow: 0 6px 18px rgba(15, 42, 74, 0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .stat-card .num {
+      font-family: "Poppins", sans-serif;
+      font-weight: 700;
+      font-size: 1.35rem;
+      color: var(--navy);
+      display: block;
+    }
+
+    .stat-card .num.num-small {
+      font-size: 1.1rem;
+      line-height: 1.3;
+    }
+
+    .stat-card .label {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+      display: block;
+    }
+
+    .hero-media {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 4/3.4;
+      box-shadow: 0 20px 45px rgba(15, 42, 74, 0.18);
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Placeholder image blocks (swap with real <img> later) */
+    .img-placeholder {
+      width: 100%;
+      height: 100%;
+      background: repeating-linear-gradient(135deg,
+          #dce4ee,
+          #dce4ee 12px,
+          #e7edf4 12px,
+          #e7edf4 24px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #8ca0b7;
+      font-family: "Poppins", sans-serif;
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-align: center;
+      padding: 10px;
+    }
+
+    /* ---------- Services ---------- */
+    .services {
+      padding: 90px 0;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      max-width: 760px;
+      margin: 0 auto 18px;
+    }
+
+    .services>.container>p {
+      color: var(--text-muted);
+      max-width: 680px;
+      margin: 0 auto 48px;
+      font-size: 1rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      text-align: left;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-md);
+      padding: 30px 28px;
+      transition:
+        transform 0.18s ease,
+        box-shadow 0.18s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(15, 42, 74, 0.08);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .service-icon svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .service-icon.blue {
+      background: #e3ebf6;
+      color: #3b6ec7;
+    }
+
+    .service-icon.peach {
+      background: #fbebd9;
+      color: #e08a2e;
+    }
+
+    .service-icon.mint {
+      background: #e4efea;
+      color: #3e9270;
+    }
+
+    .service-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* ---------- Efficiency (dark) ---------- */
+    .efficiency {
+      background: var(--navy);
+      padding: 80px 0;
+    }
+
+    .efficiency-panel {
+      background: var(--navy-2);
+      border-radius: var(--radius-lg);
+      padding: 44px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .efficiency h2 {
+      color: var(--white);
+      font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+      margin-bottom: 18px;
+    }
+
+    .efficiency-panel p {
+      color: #b9c6d6;
+      font-size: 1rem;
+    }
+
+    .efficiency-points {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .point-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.92rem;
+      color: #e7ecf3;
+    }
+
+    .point-card svg {
+      width: 20px;
+      height: 20px;
+      color: var(--orange);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .efficiency-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .eff-stat {
+      background: var(--navy-2);
+      border-radius: var(--radius-md);
+      padding: 26px 24px;
+    }
+
+    .eff-stat .big {
+      font-family: "Poppins", sans-serif;
+      font-weight: 700;
+      font-size: 1.6rem;
+      color: var(--orange);
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .eff-stat .desc {
+      color: #b9c6d6;
+      font-size: 0.9rem;
+    }
+
+    /* ---------- Portfolio ---------- */
+    .portfolio {
+      padding: 90px 0;
+      background: var(--bg-soft);
+      text-align: center;
+    }
+
+    .portfolio h2 {
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      max-width: 760px;
+      margin: 0 auto 18px;
+    }
+
+    .portfolio>.container>p {
+      color: var(--text-muted);
+      max-width: 620px;
+      margin: 0 auto 48px;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      text-align: left;
+    }
+
+    .portfolio-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 4/3.1;
+      box-shadow: 0 10px 24px rgba(15, 42, 74, 0.08);
+    }
+
+    .portfolio-card .img-placeholder {
+      position: absolute;
+      inset: 0;
+    }
+
+    .portfolio-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .portfolio-caption {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      background: rgba(15, 42, 74, 0.82);
+      color: var(--white);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+    }
+
+    .portfolio-caption strong {
+      display: block;
+      font-family: "Poppins", sans-serif;
+      font-size: 0.98rem;
+      margin-bottom: 2px;
+    }
+
+    .portfolio-caption span {
+      font-size: 0.82rem;
+      color: #c9d3df;
+    }
+
+    /* ---------- Contact ---------- */
+    .contact {
+      padding: 90px 0 60px;
+    }
+
+    .contact-top {
+      display: flex;
+      flex-direction: column;   /* <-- добавить */
+      align-items: flex-start;  /* чтобы не растягивались */
+      gap: 12px;
+      margin-top: 20px;
+      color: var(--navy);
+      font-weight: 500;
+   }
+
+    .contact-top a {
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: none;
+   }
+
+    .contact-top svg {
+      width: 18px;
+      height: 18px;
+      color: var(--navy);
+    }
+
+    .contact-panel {
+      background: #f5f7fb;
+      border-radius: 32px;
+      padding: 48px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+   }
+
+    .contact-panel h2 {
+      font-size: clamp(1.5rem, 2.6vw, 2rem);
+      margin-bottom: 16px;
+    }
+
+    .contact-panel>div>p {
+      color: var(--text-muted);
+    }
+
+    .contact-form {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      box-shadow: 0 10px 30px rgba(15, 42, 74, 0.06);
+    }
+
+    .field {
+      margin-bottom: 18px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--navy);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #e2e7ee;
+      background: #fafbfc;
+      font-family: "Inter", sans-serif;
+      font-size: 0.95rem;
+      color: var(--navy);
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 90px;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: 2px solid var(--orange);
+      outline-offset: 1px;
+      background: var(--white);
+    }
+
+    .submit-btn {
+      width: 100%;
+      justify-content: center;
+    }
+
     footer {
       text-align: center;
       padding: 26px 24px 40px;
       color: var(--text-muted);
       font-size: 0.85rem;
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-media {
+        order: -1;
+        aspect-ratio: 16/10;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .efficiency-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .efficiency-stats {
+        grid-template-columns: 1fr;
+      }
+
+      .portfolio-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .contact-panel {
+        grid-template-columns: 1fr;
+        padding: 32px;
+      }
     }
 
     @media (max-width: 640px) {
@@ -312,6 +808,59 @@
       .nav-toggle {
         display: flex;
       }
+
+      .hero {
+        padding: 40px 0 30px;
+      }
+
+      .hero-ctas .btn {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .hero-ctas {
+        flex-direction: column;
+      }
+
+      .hero-stats {
+        gap: 8px;
+      }
+
+      .stat-card {
+        padding: 12px 10px;
+      }
+
+      .services,
+      .portfolio,
+      .contact {
+        padding: 56px 0;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .portfolio-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .efficiency-panel {
+        padding: 28px;
+      }
+
+      .contact-panel {
+        padding: 24px;
+      }
+
+      .contact-form {
+        padding: 20px;
+      }
+    }
+
+    .required {
+      color: var(--orange-dark);
+      font-weight: 700;
+      margin-left: 2px;
     }
 
     /* ---------- Single article page ---------- */
@@ -361,29 +910,11 @@
       font-size: 1.02rem;
     }
 
-    .article-body strong {
-      color: var(--navy);
-      font-weight: 600;
-    }
-
     .article-body h2 {
       font-family: 'Poppins', sans-serif;
       color: var(--navy);
-      font-size: 1.32rem;
-      margin: 34px 0 14px;
-    }
-
-    .article-body ul {
-      list-style: disc;
-      padding-left: 22px;
-      margin-bottom: 20px;
-      color: var(--text-muted);
-    }
-
-    .article-body li {
-      line-height: 1.7;
-      margin-bottom: 10px;
-      font-size: 1.02rem;
+      font-size: 1.3rem;
+      margin: 32px 0 14px;
     }
 
     .article-cta {
@@ -405,7 +936,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Cómo elegir el mejor aislamiento acústico para tu vivienda",
-  "description": "Guía práctica para elegir el aislamiento acústico adecuado en tu vivienda: diferencia entre ruido aéreo y de impacto, sistemas de Pladur con lana de roca y errores que debes evitar.",
+  "description": "Guía práctica para elegir el aislamiento acústico adecuado según el tipo de ruido: vecinos, tráfico o instalaciones.",
   "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80",
   "author": {
     "@type": "Organization",
